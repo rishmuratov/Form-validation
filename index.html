@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Валидация формы</title>
+</head>
+<body>
+<div class="container">
+    <form id="form" class="form">
+        <h2>Зарегистрируйтесь</h2>
+        <div class="form-control">
+            <label for="username">Имя пользователя</label>
+            <input type="text" id="username" placeholder="Введите имя пользователя">
+            <small>Сообщение об ошибке</small>
+        </div>
+        <div class="form-control">
+            <label for="email">Электронная почта</label>
+            <input type="text" id="email" placeholder="Введите электронную почту">
+            <small>Сообщение об ошибке</small>
+        </div>
+        <div class="form-control">
+            <label for="password">Пароль</label>
+            <input type="password" id="password" placeholder="Введите пароль">
+            <small>Сообщение об ошибке</small>
+        </div>
+        <div class="form-control">
+            <label for="password2">Подтверждение пароля</label>
+            <input type="password" id="password2" placeholder="Введите пароль ещё раз">
+            <small>Сообщение об ошибке</small>
+        </div>
+        <button>Отправить</button>
+    </form>
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
